@@ -9,7 +9,9 @@ public class atv01 {
 	public static void main(String[] args) {
 
 		AccountService accountService = new AccountService();
+		
 		EmailService emailService = new EmailService();
+		
 		LogService logService = new LogService();
 		
 		String usuario="Kaio Sousa";
